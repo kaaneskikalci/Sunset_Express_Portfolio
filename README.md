@@ -85,7 +85,7 @@ Code comments and the case study record several changes made after playtests:
 
 ## Why development stopped
 
-The prototype passed its internal Stage 0 feel test. Even so, the team grew less confident that the interaction had enough depth to sustain a full game. An active-ragdoll pivot also proved incompatible with the deterministic, tick-ordered architecture the game relied on. The [technical postmortem](https://kaaneskikalci.com/files/sunset-express-technical-postmortem.pdf) covers the three failed attempts. Stopping was a production decision: we chose not to keep investing in content and technical fixes before the underlying loop had proven worth scaling.
+The prototype passed its internal Stage 0 feel test. Even so, the team grew less confident that the interaction had enough depth to sustain a full game. We then tried to pivot to active ragdolls. The articulated body never settled reliably, even on a single machine, so we never reached network integration, and the approach did not fit the deterministic, tick-ordered architecture the game relied on either. The [technical postmortem](https://kaaneskikalci.com/files/sunset-express-technical-postmortem.pdf) covers the three failed attempts. Stopping was a production decision: we chose not to keep investing in content and technical fixes before the underlying loop had proven worth scaling.
 
 What I learned:
 
