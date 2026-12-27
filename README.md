@@ -26,7 +26,7 @@ The code turns these into hard rules, and its comments cite the GDD sections:
 - **Readable triggers (1.4).** Every failure has a cause players can learn, such as a tilt angle, an impact or a sustained condition. Nothing is random.
 - **Difficulty from physics, not multipliers (4.5).** Each character's movement force is capped, so the coffin's mass is what slows the team, and extra carriers genuinely make it lighter.
 - **Release always works (6.5).** Letting go is a panic button that fires instantly, whatever else is happening.
-- **Watch the coffin, not the HUD (13.2).** There is no strain bar, only a shaking hand icon when a grip is close to breaking.
+- **Watch the coffin, not the HUD (13.2).** There is no strain bar, only a visual warning when a grip is close to breaking.
 - **No soft-locks (4.6).** Damage can destroy the lid but never the coffin body.
 
 ## Core loop
@@ -85,7 +85,7 @@ Code comments and the case study record several changes made after playtests:
 
 ## Why development stopped
 
-The prototype passed its internal Stage 0 feel test. Even so, the team grew less confident that the interaction had enough depth to sustain a full game. We then tried to pivot to active ragdolls. The articulated body never settled reliably, even on a single machine, so we never reached network integration, and the approach did not fit the deterministic, tick-ordered architecture the game relied on either. The [technical postmortem](https://kaaneskikalci.com/files/sunset-express-technical-postmortem.pdf) covers the three failed attempts. Stopping was a production decision: we chose not to keep investing in content and technical fixes before the underlying loop had proven worth scaling.
+The prototype passed its Stage 0 feel test. Even so, the team grew less confident that the interaction had enough depth to sustain a full game. We then tried to pivot to active ragdolls. The articulated body never settled reliably, even on a single machine, so we never reached network integration, and the approach did not fit the deterministic, tick-ordered architecture the game relied on either. The [technical postmortem](https://kaaneskikalci.com/files/sunset-express-technical-postmortem.pdf) covers the three failed attempts. Stopping was a production decision: we chose not to keep investing in content and technical fixes before the underlying loop had proven worth scaling.
 
 What I learned:
 
