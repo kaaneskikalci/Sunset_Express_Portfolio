@@ -24,7 +24,7 @@ From the team's [GDD v0.3](https://kaaneskikalci.com/files/sunset-express-gdd-en
 The code turns these into hard rules, and its comments cite the GDD sections:
 
 - **Readable triggers (1.4).** Every failure has a cause players can learn, such as a tilt angle, an impact or a sustained condition. Nothing is random.
-- **Difficulty from physics, not multipliers (4.5).** Each character's movement force is fixed, so the coffin's mass is what slows the team, and extra carriers genuinely make it lighter.
+- **Difficulty from physics, not multipliers (4.5).** Each character's movement force is capped, so the coffin's mass is what slows the team, and extra carriers genuinely make it lighter.
 - **Release always works (6.5).** Letting go is a panic button that fires instantly, whatever else is happening.
 - **Watch the coffin, not the HUD (13.2).** There is no strain bar, only a shaking hand icon when a grip is close to breaking.
 - **No soft-locks (4.6).** Damage can destroy the lid but never the coffin body.
@@ -36,7 +36,7 @@ The code turns these into hard rules, and its comments cite the GDD sections:
 3. **Bury:** the contract completes only when nobody is holding the coffin and it has settled in the grave, so the team has to let go together.
 4. **Report:** time, coffin damage, and whether the corpse actually arrived.
 
-Payment and end-of-job stats were designed but deliberately left out until the economy was settled ([`ContractReport.cs`](Assets/_Game/Scripts/Runtime/GameLoop/ContractReport.cs)).
+Payment, bonuses and the joke stats were designed but deliberately left out until the economy was settled ([`ContractReport.cs`](Assets/_Game/Scripts/Runtime/GameLoop/ContractReport.cs)).
 
 ## Key mechanics
 
